@@ -1,0 +1,6 @@
+-keepattributes *Annotation*
+-keepclassmembers class kotlinx.serialization.json.** { *; }
+-keep,allowobfuscation,allowshrinking interface retrofit2.Call
+-keepclassmembers class ru.pogodafree.app.data.model.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
